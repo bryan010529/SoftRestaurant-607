@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SoftRestaurant607.Core", "SoftRestaurant607.Core\SoftRestaurant607.Core.csproj", "{DCC84B74-DAF8-49A1-83B5-0B0D40C9D0BA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SoftRestaurant607.Tests", "SoftRestaurant607.Tests\SoftRestaurant607.Tests.csproj", "{3CF1FADA-9AB1-446B-A82C-53860FE7A514}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SoftRestaurant607.App", "SoftRestaurant607.App\SoftRestaurant607.App.csproj", "{EA01A888-6A5F-4638-B8DC-696F32DF87A8}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DCC84B74-DAF8-49A1-83B5-0B0D40C9D0BA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DCC84B74-DAF8-49A1-83B5-0B0D40C9D0BA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DCC84B74-DAF8-49A1-83B5-0B0D40C9D0BA}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{DCC84B74-DAF8-49A1-83B5-0B0D40C9D0BA}.Debug|x64.Build.0 = Debug|Any CPU
+		{DCC84B74-DAF8-49A1-83B5-0B0D40C9D0BA}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{DCC84B74-DAF8-49A1-83B5-0B0D40C9D0BA}.Debug|x86.Build.0 = Debug|Any CPU
+		{DCC84B74-DAF8-49A1-83B5-0B0D40C9D0BA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DCC84B74-DAF8-49A1-83B5-0B0D40C9D0BA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DCC84B74-DAF8-49A1-83B5-0B0D40C9D0BA}.Release|x64.ActiveCfg = Release|Any CPU
+		{DCC84B74-DAF8-49A1-83B5-0B0D40C9D0BA}.Release|x64.Build.0 = Release|Any CPU
+		{DCC84B74-DAF8-49A1-83B5-0B0D40C9D0BA}.Release|x86.ActiveCfg = Release|Any CPU
+		{DCC84B74-DAF8-49A1-83B5-0B0D40C9D0BA}.Release|x86.Build.0 = Release|Any CPU
+		{3CF1FADA-9AB1-446B-A82C-53860FE7A514}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3CF1FADA-9AB1-446B-A82C-53860FE7A514}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3CF1FADA-9AB1-446B-A82C-53860FE7A514}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{3CF1FADA-9AB1-446B-A82C-53860FE7A514}.Debug|x64.Build.0 = Debug|Any CPU
+		{3CF1FADA-9AB1-446B-A82C-53860FE7A514}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{3CF1FADA-9AB1-446B-A82C-53860FE7A514}.Debug|x86.Build.0 = Debug|Any CPU
+		{3CF1FADA-9AB1-446B-A82C-53860FE7A514}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3CF1FADA-9AB1-446B-A82C-53860FE7A514}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3CF1FADA-9AB1-446B-A82C-53860FE7A514}.Release|x64.ActiveCfg = Release|Any CPU
+		{3CF1FADA-9AB1-446B-A82C-53860FE7A514}.Release|x64.Build.0 = Release|Any CPU
+		{3CF1FADA-9AB1-446B-A82C-53860FE7A514}.Release|x86.ActiveCfg = Release|Any CPU
+		{3CF1FADA-9AB1-446B-A82C-53860FE7A514}.Release|x86.Build.0 = Release|Any CPU
+		{EA01A888-6A5F-4638-B8DC-696F32DF87A8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA01A888-6A5F-4638-B8DC-696F32DF87A8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA01A888-6A5F-4638-B8DC-696F32DF87A8}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{EA01A888-6A5F-4638-B8DC-696F32DF87A8}.Debug|x64.Build.0 = Debug|Any CPU
+		{EA01A888-6A5F-4638-B8DC-696F32DF87A8}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{EA01A888-6A5F-4638-B8DC-696F32DF87A8}.Debug|x86.Build.0 = Debug|Any CPU
+		{EA01A888-6A5F-4638-B8DC-696F32DF87A8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA01A888-6A5F-4638-B8DC-696F32DF87A8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EA01A888-6A5F-4638-B8DC-696F32DF87A8}.Release|x64.ActiveCfg = Release|Any CPU
+		{EA01A888-6A5F-4638-B8DC-696F32DF87A8}.Release|x64.Build.0 = Release|Any CPU
+		{EA01A888-6A5F-4638-B8DC-696F32DF87A8}.Release|x86.ActiveCfg = Release|Any CPU
+		{EA01A888-6A5F-4638-B8DC-696F32DF87A8}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

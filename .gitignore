@@ -1,0 +1,12 @@
+bin/
+obj/
+artifacts/
+.vs/
+*.user
+*.suo
+*.cache
+*.log
+*.tmp
+*.pdb
+*.aps
+TestResults/

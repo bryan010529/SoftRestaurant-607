@@ -1,0 +1,46 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>SoftRestaurant607</AssemblyName>
+    <Product>Soft Restaurant 607</Product>
+    <ApplicationIcon>Assets\SoftRestaurant607.ico</ApplicationIcon>
+    <Nullable>disable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\SoftRestaurant607.Core\SoftRestaurant607.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="DevExpress.Data.v24.2">
+      <HintPath>C:\Program Files\DevExpress 24.2\Components\Bin\Framework\DevExpress.Data.v24.2.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Drawing.v24.2">
+      <HintPath>C:\Program Files\DevExpress 24.2\Components\Bin\Framework\DevExpress.Drawing.v24.2.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Utils.v24.2">
+      <HintPath>C:\Program Files\DevExpress 24.2\Components\Bin\Framework\DevExpress.Utils.v24.2.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraEditors.v24.2">
+      <HintPath>C:\Program Files\DevExpress 24.2\Components\Bin\Framework\DevExpress.XtraEditors.v24.2.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraGrid.v24.2">
+      <HintPath>C:\Program Files\DevExpress 24.2\Components\Bin\Framework\DevExpress.XtraGrid.v24.2.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraPrinting.v24.2">
+      <HintPath>C:\Program Files\DevExpress 24.2\Components\Bin\Framework\DevExpress.XtraPrinting.v24.2.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Printing.v24.2.Core">
+      <HintPath>C:\Program Files\DevExpress 24.2\Components\Bin\Framework\DevExpress.Printing.v24.2.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraReports.v24.2">
+      <HintPath>C:\Program Files\DevExpress 24.2\Components\Bin\Framework\DevExpress.XtraReports.v24.2.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
